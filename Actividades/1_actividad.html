@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1_posicionamiento - Sticky Layout</title>
+    <style>
+      body, html {
+        margin: 0;
+        padding: 0;
+        background-color: darkblue;
+        height: 100%;
+        font-family: "Times New Roman", Times, serif;
+      }
+
+      .scroll-container {
+        min-height: 200vh;
+        padding: 0;
+      }
+
+      .content-column {
+        width: 50vw;
+        display: flex;
+        flex-direction: column;
+        border-left: 2px solid #000040;
+      }
+
+      .info-block {
+        padding: 12px 20px;
+        font-size: 18px;
+        background-color: #f0f8ff;
+        border-bottom: 1px solid #add8e6;
+        box-sizing: border-box;
+      }
+
+      .info-block.sticky-header {
+        background-color: #ffead0; 
+        position: sticky; 
+        top: 0;
+        z-index: 100;
+        font-weight: 500;
+      }
+
+      .info-block.static-element {
+        position: static;
+      }
+    </style>
+</head>
+<body>
+    <div class="scroll-container">
+      <div class="content-column">
+        <div class="info-block sticky-header">Elemento Pegajoso (Sticky)</div>
+        <div class="info-block static-element">Elemento Estático 1</div>
+        <div class="info-block static-element">Elemento Estático 2</div>
+        <div class="info-block static-element">Elemento Estático 3</div>
+        <div class="info-block static-element">Elemento Estático 4</div>
+      </div>
+    </div>
+</body>
+</html>

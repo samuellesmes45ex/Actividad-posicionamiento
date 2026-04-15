@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>4_posicionamiento - Layout</title>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+      }
+
+      .app-layout {
+        width: 80%;
+        height: 95%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+      }
+
+      .site-header {
+        height: 20%;
+        background-color: #8a2be2;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #adff2f; 
+        font-weight: bold;
+      }
+
+      .navigation-bar {
+        height: 8%;
+        background-color: #5f9ea0; 
+        border-radius: 10px;
+      }
+
+      .main-content-area {
+        flex: 1; 
+        display: flex;
+        gap: 10px;
+      }
+
+      .articles-container {
+        flex: 2;
+        background-color: #7fffd4; 
+        border-radius: 10px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .content-item {
+        background-color: #b22222; 
+        flex: 1;
+        border-radius: 8px;
+        color: white;
+        padding: 5px 10px;
+        font-size: 10px;
+      }
+
+      .sidebar-info {
+        flex: 1;
+        background-color: #deb887; 
+        border-radius: 10px;
+      }
+
+      .site-footer {
+        height: 15%;
+        background-color: #556b2f; 
+        border-radius: 10px;
+      }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <header class="site-header">Ejemplo maquetación</header>
+        <nav class="navigation-bar"></nav>
+        <main class="main-content-area">
+            <section class="articles-container">
+                <article class="content-item">Artículo 1</article>
+                <article class="content-item">Artículo 2</article>
+                <article class="content-item">Artículo 3</article>
+                <article class="content-item">Artículo 4</article>
+                <article class="content-item">Artículo 5</article>
+            </section>
+            <aside class="sidebar-info"></aside>
+        </main>
+        <footer class="site-footer"></footer>
+    </div>
+</body>
+</html>

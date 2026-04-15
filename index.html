@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Entregas - Jhoan</title>
+    <style>
+        :root {
+            --primary-accent: #7c4dff;
+            --bg-dark: #0f172a;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body { 
+            font-family: 'Segoe UI', system-ui, sans-serif; 
+            margin: 0;
+            display: flex;
+            background-color: var(--bg-dark); 
+            color: white;
+            min-height: 100vh;
+        }
+
+        .sidebar-container {
+            width: 280px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border-right: 1px solid rgba(255,255,255,0.1);
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: var(--primary-accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid var(--primary-accent);
+            padding-bottom: 10px;
+        }
+
+        .nav-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav-item { margin-bottom: 15px; }
+
+        .nav-link {
+            display: block;
+            padding: 12px 20px;
+            color: #cbd5e1;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid transparent;
+        }
+
+        .nav-link:hover {
+            background: var(--primary-accent);
+            color: white;
+            transform: translateX(10px);
+            box-shadow: 0 4px 15px rgba(124, 77, 255, 0.3);
+        }
+
+        .main-view {
+            flex-grow: 1;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar-container">
+        <h1 class="project-title">Proyectos</h1>
+        <ul class="nav-list">
+            <li class="nav-item"><a href="Actividades/1_actividad.html" class="nav-link">Posicionamiento Sticky</a></li>
+            <li class="nav-item"><a href="Actividades/2_actividad.html" class="nav-link">Navegación Flex</a></li>
+            <li class="nav-item"><a href="Actividades/3_actividad.html" class="nav-link">Perfil Biográfico</a></li>
+            <li class="nav-item"><a href="Actividades/4_actividad.html"class="nav-link">Maquetación Layout</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-view">
+        <div>
+            <h2>Bienvenido</h2>
+            <p>Selecciona una entrega en el menú lateral para visualizarla.</p>
+        </div>
+    </main>
+</body>
+</html>

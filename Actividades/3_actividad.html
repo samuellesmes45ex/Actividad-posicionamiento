@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3_posicionamiento - Perfil</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f0f0f0;
+      }
+
+      .profile-card {
+        width: 600px;
+        margin: 20px auto;
+        border: 1px solid #ccc;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .hero-section {
+        display: flex;
+        flex-direction: column;
+        height: 480px; 
+      }
+
+      .banner-background {
+        background-color: #8b4513;
+        flex: 2;
+      }
+
+      .avatar-container {
+        background-color: #d35400;
+        flex: 1; 
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center; 
+      }
+      
+      .profile-picture {
+        width: 150px;
+        height: 150px;
+        background-color: #808080; 
+        border: 4px solid white; 
+        color: black;
+        font-size: 14px;
+        padding: 10px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .bio-section {
+        background-color: #f1c40f; 
+        padding: 60px 40px;
+      }
+
+      .bio-title {
+        font-size: 32px;
+        margin: 0 0 20px 0;
+        font-weight: bold;
+      }
+
+      .bio-text {
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .developer-footer {
+        background-color: #2980b9; 
+        color: white;
+        padding: 30px;
+        font-size: 16px;
+        line-height: 1.4;
+      }
+
+      .developer-name {
+        display: block;
+        margin-top: 10px;
+        font-size: 18px;
+      }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="hero-section">
+            <div class="banner-background"></div>
+            <div class="avatar-container">
+                <div class="profile-picture">
+                    Foto del usuario (150px x 150px)
+                </div>
+            </div>
+        </div>
+
+        <div class="bio-section">
+            <h1 class="bio-title">Nombre de la persona</h1>
+            <p class="bio-text">Texto descriptivo para la biografía del usuario.</p>
+        </div>
+
+        <div class="developer-footer">
+            Diseño realizado para la entrega de posicionamiento.
+            <strong class="developer-name">Plantilla Realizada por: Noé Zavala - 666 - 0148745</strong>
+        </div>
+    </div>
+</body>
+</html>
